@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# Покрытие тестами
+.coverage
+coverage.xml
+htmlcov/
+
+# Тесты / pytest
+.pytest_cache/
+
+# Редакторы / ОС
+.idea/
+.vscode/
+.DS_Store
+.env

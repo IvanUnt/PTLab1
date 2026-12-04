@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<students>
+  <student name="Иванов Иван Иванович">
+    <subject name="математика" score="100"/>
+    <subject name="программирование" score="100"/>
+    <subject name="литература" score="100"/>
+  </student>
+  <student name="Петров Петр Петрович">
+    <subject name="математика" score="78"/>
+    <subject name="химия" score="87"/>
+    <subject name="социология" score="61"/>
+  </student>
+  <student name="Сидоров Семен Семенович">
+    <subject name="математика" score="90"/>
+    <subject name="физика" score="100"/>
+  </student>
+</students>
